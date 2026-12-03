@@ -1,0 +1,42 @@
+# Notes Akun 🔐
+
+**Brankas catatan akun pribadi yang 100% offline.** Simpan nama pengguna dan kata sandi semua akunmu (Google, Yahoo, media sosial, dan lainnya) dalam satu aplikasi yang terenkripsi dan terkunci PIN — tanpa internet, tanpa server, tanpa akun.
+
+![Logo Notes Akun](logo.png)
+
+## Unduh
+
+➡️ **[Unduh NotesAkun-v2.3.0.apk](https://github.com/donigustriandi/notes-akun/releases/latest)** (Android 8.0 ke atas, ukuran ±81 KB)
+
+## Cara Pasang
+
+1. Unduh file APK dari halaman Releases.
+2. Buka file tersebut dari Pengelola File / folder Unduhan.
+3. Jika HP meminta izin, aktifkan **"Izinkan dari sumber ini"** (pemasangan dari luar Play Store).
+4. Ketuk **Instal**. Peringatan Play Protect adalah hal yang wajar untuk aplikasi di luar Play Store.
+5. Buka aplikasi, buat **PIN 4–6 angka**, dan mulai menyimpan akunmu.
+
+## Fitur
+
+- 🔒 Terkunci PIN 4–6 angka, bisa dibuka juga dengan sidik jari
+- 🛡️ Semua data terenkripsi AES-GCM dengan kunci dari PIN-mu
+- 📴 **100% offline** — aplikasi tidak meminta izin internet sama sekali
+- 🚫 **Tanpa iklan, tanpa pelacakan, tanpa pengumpulan data**
+- 🔤 Daftar akun terurut abjad A–Z dan bisa dicari
+- 📎 Lampiran gambar/file per akun (ikut terenkripsi)
+- 💾 Cadangan ekspor/impor terenkripsi dengan kata sandi cadangan
+- 📥 Impor massal dari teks catatan lama
+
+## Keamanan & Privasi
+
+- Data hanya tersimpan di HP masing-masing pengguna. Tidak ada server, tidak ada sinkronisasi, tidak ada data yang dikirim ke mana pun.
+- **PIN yang lupa tidak dapat dipulihkan** — karena memang tidak ada pihak lain yang memegang kuncinya. Simpan cadangan terenkripsi secara berkala lewat menu Cadangan di aplikasi.
+- Baca [Kebijakan Privasi](KEBIJAKAN-PRIVASI.md).
+
+## Catatan
+
+Aplikasi ini dibagikan apa adanya (gratis). Membagikan file APK ini tidak membagikan data siapa pun — setiap orang membuat PIN dan catatan sendiri di HP masing-masing.
+
+---
+
+Dibuat oleh Doni Gustriandi bersama Muse.
