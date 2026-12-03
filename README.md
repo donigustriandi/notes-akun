@@ -13,6 +13,7 @@
 Notes Akun gratis dan akan tetap gratis. Jika aplikasi ini bermanfaat untukmu, kamu bisa mendukung pengembangnya lewat donasi sukarela:
 
 ☕ **[Trakteer — trakteer.id/doni_gustriandi](https://trakteer.id/doni_gustriandi)**
+💝 **[Saweria — saweria.co/donigustriandi](https://saweria.co/donigustriandi)**
 
 Terima kasih atas dukungannya! 🙏
 
