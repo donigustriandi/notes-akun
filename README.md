@@ -1,6 +1,6 @@
-# Notes Akun 🔐
+# Notes Akun — Aplikasi Catatan Kata Sandi Offline untuk Android (APK Gratis) 🔐
 
-**Brankas catatan akun pribadi yang 100% offline.** Simpan nama pengguna dan kata sandi semua akunmu — email, semua media sosial, sampai data akun game — dalam satu aplikasi yang terenkripsi dan terkunci PIN, tanpa internet, tanpa server, tanpa akun.
+**Brankas catatan akun pribadi yang 100% offline.** Simpan nama pengguna dan kata sandi semua akunmu — email, semua media sosial, sampai data akun game — dalam satu aplikasi yang terenkripsi dan terkunci PIN, tanpa internet, tanpa server, tanpa akun. Pengelola kata sandi sederhana berbahasa Indonesia untuk menyimpan password Facebook, Instagram, TikTok, akun game, dan akun lainnya dengan aman di HP-mu sendiri.
 
 ![Logo Notes Akun](logo.png)
 
@@ -33,6 +33,12 @@ Satu aplikasi untuk semua jenis akunmu:
 - 📱 **Media sosial** — Facebook, Instagram, TikTok, WhatsApp, Telegram, X/Twitter, YouTube, dan media sosial lainnya
 - 🎮 **Akun game** — data login game seperti Mobile Legends, Free Fire, PUBG Mobile, eFootball, Genshin Impact, Roblox, dan game lainnya (ID, server, dan kata sandi bisa disimpan di catatan)
 - 🛒 **Belanja online & layanan lain** — marketplace, perbankan, pekerjaan, dan akun apa pun yang perlu kamu ingat
+
+## Kenapa Memakai Notes Akun?
+
+- **Aplikasi simpan password tanpa internet** — cocok untuk kamu yang tidak mau kata sandinya tersimpan di server orang lain.
+- **Pengganti catatan kata sandi di kertas atau aplikasi catatan biasa** — semua terenkripsi dan terkunci PIN, bukan teks polos.
+- **Ringan dan gratis** — ukuran hanya ±81 KB, tanpa iklan, tanpa langganan, tanpa perlu daftar akun.
 
 ## Fitur
 
