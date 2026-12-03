@@ -1,6 +1,6 @@
 # Notes Akun 🔐
 
-**Brankas catatan akun pribadi yang 100% offline.** Simpan nama pengguna dan kata sandi semua akunmu (Google, Yahoo, media sosial, dan lainnya) dalam satu aplikasi yang terenkripsi dan terkunci PIN — tanpa internet, tanpa server, tanpa akun.
+**Brankas catatan akun pribadi yang 100% offline.** Simpan nama pengguna dan kata sandi semua akunmu — email, semua media sosial, sampai data akun game — dalam satu aplikasi yang terenkripsi dan terkunci PIN, tanpa internet, tanpa server, tanpa akun.
 
 ![Logo Notes Akun](logo.png)
 
@@ -15,6 +15,15 @@
 3. Jika HP meminta izin, aktifkan **"Izinkan dari sumber ini"** (pemasangan dari luar Play Store).
 4. Ketuk **Instal**. Peringatan Play Protect adalah hal yang wajar untuk aplikasi di luar Play Store.
 5. Buka aplikasi, buat **PIN 4–6 angka**, dan mulai menyimpan akunmu.
+
+## Untuk Akun Apa Saja?
+
+Satu aplikasi untuk semua jenis akunmu:
+
+- 📧 **Email** — Google/Gmail, Yahoo, Outlook, dan lainnya
+- 📱 **Media sosial** — Facebook, Instagram, TikTok, WhatsApp, Telegram, X/Twitter, YouTube, dan media sosial lainnya
+- 🎮 **Akun game** — data login game seperti Mobile Legends, Free Fire, PUBG Mobile, eFootball, Genshin Impact, Roblox, dan game lainnya (ID, server, dan kata sandi bisa disimpan di catatan)
+- 🛒 **Belanja online & layanan lain** — marketplace, perbankan, pekerjaan, dan akun apa pun yang perlu kamu ingat
 
 ## Fitur
 
