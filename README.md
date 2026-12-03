@@ -8,6 +8,14 @@
 
 ➡️ **[Unduh NotesAkun-v2.3.0.apk](https://github.com/donigustriandi/notes-akun/releases/latest)** (Android 8.0 ke atas, ukuran ±81 KB)
 
+## Dukung Pengembang
+
+Notes Akun gratis dan akan tetap gratis. Jika aplikasi ini bermanfaat untukmu, kamu bisa mendukung pengembangnya lewat donasi sukarela:
+
+☕ **[Trakteer — trakteer.id/doni_gustriandi](https://trakteer.id/doni_gustriandi)**
+
+Terima kasih atas dukungannya! 🙏
+
 ## Cara Pasang
 
 1. Unduh file APK dari halaman Releases.
